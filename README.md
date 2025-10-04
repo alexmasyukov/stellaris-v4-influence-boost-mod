@@ -61,3 +61,5 @@ This mod adds a campaign edict that boosts influence production by +100 per mont
 **Compatibility / Совместимость / 兼容性:** Stellaris v4.1.3+
 
 **Technical Details / Технические детали / 技术细节:** See [DETAILS.md](DETAILS.md)
+
+A mod by Claude Code & Alexey Masyukov | v1.0.0
