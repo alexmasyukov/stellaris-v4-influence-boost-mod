@@ -1,0 +1,4 @@
+﻿l_english:
+ # Edicts
+ edict_influence_boost:0 "mod – Influence Boost Program"
+ edict_influence_boost_desc:0 "Launch a special program that generates +100 influence per month."

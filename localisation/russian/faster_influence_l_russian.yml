@@ -1,0 +1,4 @@
+﻿l_russian:
+ # Edicts
+ edict_influence_boost:0 "мод – Программа усиления влияния"
+ edict_influence_boost_desc:0 "Запустить специальную программу, которая генерирует +100 влияния в месяц."

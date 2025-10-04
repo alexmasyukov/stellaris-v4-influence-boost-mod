@@ -1,0 +1,4 @@
+﻿l_simp_chinese:
+ # Edicts
+ edict_influence_boost:0 "模组 – 影响力提升计划"
+ edict_influence_boost_desc:0 "启动特殊计划，每月产生+100影响力。"

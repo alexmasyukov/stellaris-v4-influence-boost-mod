@@ -1,0 +1,37 @@
+#################
+# Influence Boost Edict
+#################
+
+# Влияние +100 в месяц
+influence_boost = {
+	length = -1
+	icon = "GFX_edict_type_time"
+
+	show_tech_unlock = no
+
+	resources = {
+		category = campaigns
+		cost = {
+			energy = 10
+		}
+		upkeep = {
+			energy = 10
+		}
+	}
+
+	modifier = {
+		country_base_influence_produces_add = 100
+	}
+
+	potential = {
+		always = yes
+	}
+
+	allow = {
+		always = yes
+	}
+
+	ai_weight = {
+		weight = 0
+	}
+}
